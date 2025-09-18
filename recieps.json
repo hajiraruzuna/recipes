@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Spaghetti Bolognese",
+    "ingredients": ["spaghetti", "ground beef", "tomato sauce", "onion", "garlic"],
+    "instructions": "Cook spaghetti. Brown beef with onion and garlic. Add tomato sauce. Combine with spaghetti."
+  },
+  {
+    "id": 2,
+    "name": "Vegetable Stir Fry",
+    "ingredients": ["broccoli", "carrot", "bell pepper", "soy sauce", "ginger"],
+    "instructions": "Stir fry vegetables with ginger. Add soy sauce. Serve hot."
+  }
+]
